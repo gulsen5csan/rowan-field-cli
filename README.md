@@ -17,3 +17,7 @@ Defaults live in `config.json` when that file exists.
 Timeouts are in milliseconds.
 
 Updated 57.
+
+## Layout
+
+Keep the public surface small. Internal helpers stay in `src/` or `internal/`.
